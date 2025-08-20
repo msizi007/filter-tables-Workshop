@@ -3,3 +3,11 @@
   margin: 0;
   box-sizing: border-box;
 }
+main {
+  padding: 2rem;
+}
+p {
+  display: list-item;
+  margin-left: 2rem;
+  list-style-type: square;
+}
